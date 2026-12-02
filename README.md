@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0115-distinct-subsequences) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0279-perfect-squares](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0509-fibonacci-number) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0101-symmetric-tree) |
@@ -320,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0101-symmetric-tree) |
@@ -354,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0098-validate-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0230-kth-smallest-element-in-a-bst) |
