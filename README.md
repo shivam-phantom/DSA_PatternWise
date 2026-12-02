@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0090-subsets-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0095-unique-binary-search-trees-ii) |
 | [0140-word-break-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0140-word-break-ii) |
 | [0257-binary-tree-paths](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0494-target-sum) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0091-decode-ways) |
+| [0095-unique-binary-search-trees-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0115-distinct-subsequences) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0100-same-tree) |
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0100-same-tree) |
@@ -358,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0098-validate-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0173-binary-search-tree-iterator) |
