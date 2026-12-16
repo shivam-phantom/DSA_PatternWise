@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0877-stone-game) |
 | [0918-maximum-sum-circular-subarray](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0918-maximum-sum-circular-subarray) |
 | [0931-minimum-falling-path-sum](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0931-minimum-falling-path-sum) |
+| [0986-interval-list-intersections](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0986-interval-list-intersections) |
 | [0994-rotting-oranges](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/1020-number-of-enclaves) |
 | [1049-last-stone-weight-ii](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/1049-last-stone-weight-ii) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0344-reverse-string) |
+| [0986-interval-list-intersections](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0986-interval-list-intersections) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sorting
 |  |
@@ -671,4 +673,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0062-unique-paths) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/shivam-phantom/DSA_PatternWise/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
